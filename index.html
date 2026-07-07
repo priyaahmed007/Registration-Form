@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-blue-100 via-indigo-100 to-purple-100 min-h-screen flex items-center justify-center py-10">
+
+    <div class="bg-white shadow-2xl rounded-2xl w-full max-w-3xl p-8">
+
+        <h1 class="text-4xl font-bold text-center text-indigo-600 mb-2">
+            Registration Form
+        </h1>
+
+        <p class="text-center text-gray-500 mb-8">
+            Create your account by filling in the information below.
+        </p>
+
+        <form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <!-- Full Name -->
+            <div>
+                <label class="block font-semibold mb-2" for="fullname">
+                    Full Name
+                </label>
+                <input
+                    type="text"
+                    id="fullname"
+                    placeholder="John Doe"
+                    required
+                    class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                >
+            </div>
+
+            <!-- Email -->
+            <div>
+                <label class="block font-semibold mb-2" for="email">
+                    Email
+                </label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="example@email.com"
+                    required
+                    class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                >
+            </div>
+
+            <!-- Password -->
+            <div>
+                <label class="block font-semibold mb-2" for="password">
+                    Password
+                </label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="********"
+                    required
+                    class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                >
+            </div>
+
+            <!-- Confirm Password -->
+            <div>
+                <label class="block font-semibold mb-2" for="confirm">
+                    Confirm Password
+                </label>
+                <input
+                    type="password"
+                    id="confirm"
+                    placeholder="********"
+                    required
+                    class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                >
+            </div>
+
+            <!-- Phone -->
+            <div>
+                <label class="block font-semibold mb-2" for="phone">
+                    Phone Number
+                </label>
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="01234567890"
+                    class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                >
+            </div>
+
+            <!-- Date of Birth -->
+            <div>
+                <label class="block font-semibold mb-2" for="dob">
+                    Date of Birth
+                </label>
+                <input
+                    type="date"
+                    id="dob"
+                    class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                >
+            </div>
+
+            <!-- Country -->
+            <div>
+                <label class="block font-semibold mb-2">
+                    Country
+                </label>
+                <select class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    <option>Select Country</option>
+                    <option>Bangladesh</option>
+                    <option>India</option>
+                    <option>Pakistan</option>
+                    <option>United States</option>
+                    <option>Canada</option>
+                    <option>United Kingdom</option>
+                </select>
+            </div>
+
+            <!-- Profile Picture -->
+            <div>
+                <label class="block font-semibold mb-2">
+                    Profile Picture
+                </label>
+                <input
+                    type="file"
+                    class="w-full border rounded-lg px-4 py-2"
+                >
+            </div>
+
+            <!-- Gender -->
+            <div class="md:col-span-2">
+                <label class="block font-semibold mb-2">
+                    Gender
+                </label>
+
+                <div class="flex gap-6">
+
+                    <label class="flex items-center gap-2">
+                        <input type="radio" name="gender">
+                        Male
+                    </label>
+
+                    <label class="flex items-center gap-2">
+                        <input type="radio" name="gender">
+                        Female
+                    </label>
+
+                    <label class="flex items-center gap-2">
+                        <input type="radio" name="gender">
+                        Other
+                    </label>
+
+                </div>
+            </div>
+
+            <!-- Skills -->
+            <div class="md:col-span-2">
+                <label class="block font-semibold mb-2">
+                    Skills
+                </label>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox">
+                        HTML
+                    </label>
+
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox">
+                        CSS
+                    </label>
+
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox">
+                        JavaScript
+                    </label>
+
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox">
+                        React
+                    </label>
+
+                </div>
+            </div>
+
+            <!-- Address -->
+            <div class="md:col-span-2">
+                <label class="block font-semibold mb-2">
+                    Address
+                </label>
+
+                <textarea
+                    rows="4"
+                    placeholder="Enter your address..."
+                    class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                ></textarea>
+            </div>
+
+            <!-- Terms -->
+            <div class="md:col-span-2">
+                <label class="flex items-center gap-2">
+                    <input type="checkbox" required>
+                    I agree to the Terms & Conditions.
+                </label>
+            </div>
+
+            <!-- Buttons -->
+            <div class="md:col-span-2 flex justify-center gap-4 mt-4">
+
+                <button
+                    type="submit"
+                    class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-8 py-3 rounded-lg transition duration-300"
+                >
+                    Register
+                </button>
+
+                <button
+                    type="reset"
+                    class="bg-gray-500 hover:bg-gray-600 text-white font-semibold px-8 py-3 rounded-lg transition duration-300"
+                >
+                    Reset
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
